@@ -1,0 +1,40 @@
+part_number,component,annual_requirement,unit_price_inr,supplier_location,lead_time_days,cv_percent,supplier_performance_otif_pct,open_orders_units,baseline_lead_time_days
+P01,Engine oil pump assembly,1200,4500,Maharashtra,18,8,95.0,0,18
+P02,Brake caliper assembly,4000,800,Tamil Nadu,45,9,95.0,0,45
+P03,Steering rack assembly,1500,1800,Haryana,60,18,95.0,0,60
+P04,Gearbox input shaft,3000,600,Maharashtra,25,8,95.0,0,25
+P05,Clutch pressure plate,2500,500,Gujarat,35,14,95.0,0,35
+P06,Turbocharger actuator,600,2500,Germany,120,35,95.0,0,120
+P07,Precision steering bearing,2000,1200,Japan,105,18,95.0,0,105
+P08,Suspension mounting bracket,5000,150,Maharashtra,12,28,95.0,0,12
+P09,Fuel injection pump,900,3000,Germany,110,12,95.0,0,110
+P10,Brake master cylinder,2000,1100,Maharashtra,20,9,95.0,0,20
+P11,Radiator assembly,1800,1400,Gujarat,40,15,95.0,0,40
+P12,Alternator assembly,1500,1600,South Korea,100,20,95.0,0,100
+P13,Starter motor,2000,900,Maharashtra,22,10,95.0,0,22
+P14,Propeller shaft joint,2500,450,Haryana,55,16,95.0,0,55
+P15,Wheel hub assembly,3000,700,Tamil Nadu,48,12,95.0,0,48
+P16,Engine mounting,4000,300,Maharashtra,15,14,95.0,0,15
+P17,Transmission control solenoid,800,2800,Japan,125,30,95.0,0,125
+P18,ABS sensor,2500,650,Germany,95,22,95.0,0,95
+P19,Clutch release bearing,3000,350,Gujarat,38,12,95.0,0,38
+P21,Brake disc,5000,500,Maharashtra,18,8,95.0,0,18
+P22,Suspension control arm,2800,750,Haryana,50,15,95.0,0,50
+P23,Engine timing chain,1600,900,Gujarat,32,12,95.0,0,32
+P24,Differential gear set,700,3500,Germany,115,28,95.0,0,115
+P25,Power steering pump,1100,1800,Japan,100,19,95.0,0,100
+P26,Oil filter housing,2500,400,Maharashtra,16,9,95.0,0,16
+P27,Coolant pump,2000,850,Tamil Nadu,42,13,95.0,0,42
+P28,Engine valve set,3000,250,Maharashtra,20,10,95.0,0,20
+P29,Crankshaft sensor,1200,1300,South Korea,90,24,95.0,0,90
+P30,Electronic throttle body,900,2600,Germany,130,38,95.0,0,130
+P31,Gear selector assembly,1000,1500,Japan,110,27,95.0,0,110
+P32,Exhaust manifold,1400,1000,Gujarat,35,12,95.0,0,35
+P33,Piston ring set,3500,280,Maharashtra,18,8,95.0,0,18
+P34,Connecting rod,2000,550,Haryana,55,16,95.0,0,55
+P35,Fuel injector nozzle,1500,1700,Germany,120,32,95.0,0,120
+P36,Engine gasket kit,1800,650,Maharashtra,20,11,95.0,0,20
+P37,AC compressor clutch,900,2000,South Korea,95,21,95.0,0,95
+P38,Suspension bush kit,4000,180,Maharashtra,14,25,95.0,0,14
+P39,Transmission bearing,1600,1100,Japan,105,18,95.0,0,105
+P40,Turbocharger core assembly,400,5000,Germany,140,40,95.0,0,140
